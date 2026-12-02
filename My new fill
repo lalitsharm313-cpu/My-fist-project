@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Project</title>
+  <style>
+    body {
+      background-color: #121212;
+      color: #ffffff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background-color: #1e1e1e;
+      padding: 25px;
+      border-radius: 12px;
+      max-width: 450px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    }
+    p {
+      line-height: 1.6;
+      font-size: 16px;
+      color: #e0e0e0;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>My First Project</h2>
+    <p>
+      "Bahar se sabko khush dikhta hoon, par andar se roz thoda-thoda toot raha hoon."<br><br>
+      "Khamoshi ab meri aadat ban gayi hai, kyunki ab kisi ko kuch samjhane ka mann nahi karta."<br><br>
+      "Neend toh aati hai, par ab sapno se zyada thakan mehsoos hoti hai."<br><br>
+      "Log puchte hain kya hua hai, ab unhe kaise bataun ki bina kisi wajah ke bhi dil bhari rehta hai."
+    </p>
+  </div>
+</body>
+</html>
